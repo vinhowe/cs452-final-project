@@ -1,5 +1,7 @@
 # Context
 
+> **CS 452 final project:** read the [project report](REPORT.md) and [project log](PROJECT_LOG.md). This repo is a copy of [vinhowe/context](https://github.com/vinhowe/context).
+
 A local-first workspace combining two systems in one monorepo:
 
 - **Threads & Agents** (`apps/sidebar/`, `hub/`, `packages/agents/`, `packages/context/`, `packages/editor/`): an Electron desktop app, sync hub, Chrome off-ramp/pre-flight extension, and multi-agent session manager built with Svelte 5, LiveStore, and vim-first keyboard navigation.
