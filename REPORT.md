@@ -12,8 +12,9 @@ Context is a local-first personal workspace: a docked desktop outliner for "thre
 
 ## Demo
 
-<!-- TODO(Vin): add demo video/GIF link here -->
-**Demo video:** _TODO_
+![Context demo: the threads outliner, writing Markdown and LaTeX on the canvas, live sync between two windows, an AI agent editing over MCP and being undone, a sandboxed widget, and search](docs/demo/context-demo.gif)
+
+[MP4 version](docs/demo/context-demo.mp4) (70 s).
 
 ## Architecture
 
